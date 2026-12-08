@@ -2,36 +2,43 @@
 
 A Blazor sample demonstrating how to convert Rich Text Editor HTML content to a downloadable PDF.
 
-## Project Overview
+## Overview
 
-This sample shows how to capture HTML content from the Blazor Rich Text Editor and convert it into a PDF on the server or client (as the sample demonstrates). It includes instructions to build and run the project locally so you can test export and download workflows.
+This sample shows how to capture HTML content from the [Blazor Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/blazor-rich-text-editor) and convert it into a PDF on the server or client (as the sample demonstrates). It includes instructions to build and run the project locally so you can test export and download workflows.
 
 ## Prerequisites
 
-- .NET 8.0 SDK
-- Visual Studio 2022+ or VS Code
-- Syncfusion license (if required for project packages)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Setup & Running Step
+## How to run the project
 
-Installation
+**Visual Studio 2026**:
 
-```bash
-git clone https://github.com/SyncfusionExamples/Convert-RichTextEditor-RTE-content-to-PDF-in-Blazor.git
-cd Convert-RichTextEditor-RTE-content-to-PDF-in-Blazor
-```
+* Checkout this project to a location in your disk.
+* Open the project (`BlazorRichTextEditorToPDF.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-Restore NuGet packages
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `BlazorRichTextEditorToPDF.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
 ```
 
-Run the application
+* Run the application:
 
 ```bash
 dotnet run
 ```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Usage
 
