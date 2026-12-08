@@ -8,8 +8,8 @@ This sample shows how to capture HTML content from the Blazor Rich Text Editor a
 
 ## Prerequisites
 
-- .NET 8.0 SDK
-- Visual Studio 2022+ or VS Code
+- .NET 10.0 SDK
+- Visual Studio 2026 (or 2022 17.14+) or VS Code
 - Syncfusion license (if required for project packages)
 
 ## Setup & Running Step
